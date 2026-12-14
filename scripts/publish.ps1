@@ -7,7 +7,7 @@
     android/key.properties, lalu menghitung md5 APK untuk diisi ke version.json.
 
     Script ini SENGAJA tidak menyentuh server. Upload APK + version.json dilakukan
-    manual ke http://103.103.22.7/cutikaryawan/apk/.
+    manual ke http://143.198.92.32/cutikaryawan/apk/.
 
 .EXAMPLE
     .\scripts\publish.ps1 -Catatan "Perbaikan absensi shift 20"
@@ -102,7 +102,7 @@ Write-Host '=== Certificate APK ===' -ForegroundColor Cyan
 
 # --- version.json siap upload ---
 $baseUrl = ($env:APK_BASE_URL)
-if (-not $baseUrl) { $baseUrl = 'http://103.103.22.7/cutikaryawan/apk' }
+if (-not $baseUrl) { $baseUrl = 'http://143.198.92.32/cutikaryawan/apk' }
 $namaApk = "goten-release-$Kode.apk"
 $catatanJson = if ($Catatan) { $Catatan } else { '' }
 $wajibJson = if ($Wajib) { 'true' } else { 'false' }

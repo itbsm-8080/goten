@@ -298,7 +298,7 @@ class _TambahIzinPageState extends State<TambahIzinPage> {
   String get _fotoUrl {
     if (_existingFoto == null || _existingFoto!.isEmpty) return '';
     // Pakai IP langsung seperti Delphi
-    return 'http://103.103.22.7/cutikaryawan/bukti/$_existingFoto';
+    return 'http://143.198.92.32/cutikaryawan/bukti/$_existingFoto';
   }
 
   Future<void> _submit() async {
@@ -316,7 +316,7 @@ class _TambahIzinPageState extends State<TambahIzinPage> {
     if (_selectedFile != null) {
       try {
         // URL UPLOAD — pakai IP langsung seperti Delphi
-        const String uploadUrl = 'http://103.103.22.7/cutikaryawan/upload.php';
+        const String uploadUrl = 'http://143.198.92.32/cutikaryawan/upload.php';
 
         var request = http.MultipartRequest('POST', Uri.parse(uploadUrl));
         request.fields['prefix'] = 'IZ'; // prefix seperti di Delphi

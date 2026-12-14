@@ -147,7 +147,7 @@ class _LaporanIzinPageState extends State<LaporanIzinPage> {
         ? DateFormat('dd MMM yyyy – HH:mm').format(DateTime.parse(laporan['tanggal'].toString()))
         : '';
     String fotoUrl = laporan['ij_foto'] != null && laporan['ij_foto'].toString().isNotEmpty
-        ? 'http://103.103.22.7/cutikaryawan/bukti/${laporan['ij_foto']}'
+        ? 'http://143.198.92.32/cutikaryawan/bukti/${laporan['ij_foto']}'
         : '';
 
     return Container(

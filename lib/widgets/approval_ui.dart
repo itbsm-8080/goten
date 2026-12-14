@@ -32,7 +32,7 @@ class ApprovalPalette {
   static const Color dangerSoft = Color(0xFFFDECEC);
 }
 
-const String _buktiBaseUrl = 'http://103.103.22.7/cutikaryawan/bukti';
+const String _buktiBaseUrl = 'http://143.198.92.32/cutikaryawan/bukti';
 
 String approvalBuktiUrl(String namaFile) =>
     namaFile.trim().isEmpty ? '' : '$_buktiBaseUrl/${namaFile.trim()}';
